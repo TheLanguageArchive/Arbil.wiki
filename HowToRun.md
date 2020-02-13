@@ -1,6 +1,6 @@
 # What to do if your machine refuses to run Arbil?
 
-Arbil is no longer supported or being maintained. If you need to use it, but you are having trouble starting it, the best advice I can give is to use a virtual machine that provides an environment in which Arbil does run. I have tested the following and found it to work:
+Arbil is no longer supported or being maintained. If you need to use it, but you are having trouble starting it, your best option is to use a virtual machine that provides an environment in which Arbil does run. The following has been tested to work (February 2020):
 
 * Download and install VirtualBox from <https://www.virtualbox.org> or software with similar capacities (e.g. VMWare)
 * Download Ubuntu 18.04 from <https://ubuntu.com/download/desktop>, and download the .iso file. If that page suggests a new version, go to <http://releases.ubuntu.com/18.04/>
@@ -10,3 +10,5 @@ Arbil is no longer supported or being maintained. If you need to use it, but you
 * Choose to open the file with 'Software Install' and complete the installation procedure
 * After this, the Arbil program should be listed in the applications list inside the virtual machine
 * To use files that are also on your 'host computer', you will need to define some shared folders. Instructions can be found at <https://gist.github.com/estorgio/0c76e29c0439e683caca694f338d4003>.
+
+If you have other solutions, feel free to add them here.
